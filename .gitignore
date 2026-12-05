@@ -1,0 +1,64 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Large Datasets, Audio & Extracted Feature Caches
+data/raw/*
+!data/raw/.gitkeep
+data/features/*
+!data/features/.gitkeep
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.aac
+*.m4a
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.feather
+
+# Model Checkpoints, Weights & Large Artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+experiments/checkpoints/
+experiments/runs/
+mlruns/
+wandb/
+tensorboard/
+
+# Secrets, Credentials & Local Env Files
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

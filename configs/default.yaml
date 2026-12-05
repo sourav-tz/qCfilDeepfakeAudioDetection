@@ -1,0 +1,52 @@
+# Q-CFIL Default Configuration
+# Any change to splits, features, circuit architecture, or protocol must be logged.
+
+project:
+  name: q-cfil-deepfake-audio
+  seeds: [42, 123, 456]  # >=3 seeds for initial study; >=5 for final comparisons
+  preprocessing_version: "v1.0"
+
+preprocessing:
+  target_sample_rate: 16000
+  mono: true
+  segment_duration_sec: 3.0       # Initial fixed-duration segment (3-5s practical range)
+  short_audio_policy: "pad_repeat_or_zero"  # Documented policy: zero_pad | repeat_pad
+  long_audio_policy: "fixed_chunks"         # Deterministic non-overlapping or center chunk
+  amplitude_policy: "peak_normalize_only"   # NO aggressive denoising or silence removal
+  peak_target: 0.95
+
+features:
+  views: ["spectral", "phase", "temporal"]
+  n_fft: 512
+  hop_length: 160                 # 10 ms at 16 kHz
+  win_length: 400                 # 25 ms at 16 kHz
+  n_mels: 40
+  n_lfcc: 20
+  dim_reduction: "pca"            # Options: pca | linear_proj | group_proj
+  n_qubits_prototype: 4
+  n_qubits_full: 8
+  angle_scaling: "minmax_pi"      # phi_i = pi * (x_i - a) / (b - a) fit on train only
+  clip_angles: true               # Clip out-of-range test features to [0, pi]; log clipping rate
+
+quantum:
+  device: "default.qubit"
+  diff_method: "parameter-shift"  # Verify gradients on 4-qubit prototype first
+  n_qubits: 4                     # Start with 4-qubit prototype; scale to 8 only after verification
+  n_layers: 2                     # Test L=1, 2, 3 in E7 ablations
+  entanglement: "ring"            # Options: ring | chain | none (non-entangling baseline)
+  shots: null                     # null = analytic state-vector; set integer (e.g. 1000) for E5/E7
+  adaptive_encoding: false        # Optional Section 6.5 extension (enable only after baseline works)
+
+training:
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.005
+  weight_decay: 0.0001
+  early_stopping_patience: 8
+  optimizer: "adam"
+  loss: "bce_with_logits"
+
+evaluation:
+  level: "utterance"              # Report clearly: segment vs utterance aggregation
+  positive_class: "spoof"         # 1 = spoof, 0 = bona_fide
+  threshold_selection: "eer_val"  # Select operating threshold on validation split only

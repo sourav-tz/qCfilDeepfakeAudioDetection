@@ -1,7 +1,13 @@
 # Q-CFIL: Quantum Cross-Feature Interaction Learning for Robust Deepfake Audio Detection
 
 > **Full Paper Title (Proposed):** *Q-CFIL: A Hybrid Quantum Variational Learning Framework for Cross-Feature Interaction and Generalizable Deepfake Audio Detection*
-> **Assignment Context:** Quantum Variational Intelligence for Robust Deepfake Audio Detection (Master's / PhD Research Implementation Project)
+> **Assignment Context:** Quantum Variational Intelligence for Robust Deepfake Audio Detection
+
+## Research Supervision & Project Details
+
+- **Researcher / Intern:** Sourav Mondal (NIT Kurukshetra, India)
+- **Supervisor:** **Dr. Deepika Saxena** — Associate Professor, School of Computer Science & Engineering, Division of Information Systems, **The University of Aizu**, Aizu-Wakamatsu, Japan
+
 
 ---
 

@@ -1,52 +1,64 @@
-# Q-CFIL Default Configuration
-# Any change to splits, features, circuit architecture, or protocol must be logged.
+# Q-CFIL / PCV-QCFIL Default Configuration
+# Provenance-Conditioned Cross-View Quantum Intelligence-based Deepfake Acoustic Classifier
 
 project:
   name: q-cfil-deepfake-audio
-  seeds: [42, 123, 456]  # >=3 seeds for initial study; >=5 for final comparisons
+  model_family: pcv_qcfil
+  seeds: [42, 123, 456]          # >=3 seeds initially; >=5 for final comparisons
   preprocessing_version: "v1.0"
 
 preprocessing:
   target_sample_rate: 16000
   mono: true
-  segment_duration_sec: 3.0       # Initial fixed-duration segment (3-5s practical range)
-  short_audio_policy: "pad_repeat_or_zero"  # Documented policy: zero_pad | repeat_pad
-  long_audio_policy: "fixed_chunks"         # Deterministic non-overlapping or center chunk
-  amplitude_policy: "peak_normalize_only"   # NO aggressive denoising or silence removal
+  segment_duration_sec: 3.0       # Fixed 3-second segments
+  short_audio_policy: "repeat_pad"
+  long_audio_policy: "fixed_chunks"
+  amplitude_policy: "peak_normalize_only"  # NO destructive denoising or silence removal
   peak_target: 0.95
 
 features:
-  views: ["spectral", "phase", "temporal"]
+  views: ["spectral", "temporal", "prosodic", "semantic"]  # Step 1: 4 complementary views
   n_fft: 512
   hop_length: 160                 # 10 ms at 16 kHz
   win_length: 400                 # 25 ms at 16 kHz
   n_mels: 40
   n_lfcc: 20
-  dim_reduction: "pca"            # Options: pca | linear_proj | group_proj
+  dim_reduction: "view_pca"       # Options: view_pca (1/2 dims per view) | pca
   n_qubits_prototype: 4
   n_qubits_full: 8
-  angle_scaling: "minmax_pi"      # phi_i = pi * (x_i - a) / (b - a) fit on train only
-  clip_angles: true               # Clip out-of-range test features to [0, pi]; log clipping rate
+  angle_scaling: "minmax_pi"      # Fit strictly on training partition
+  clip_angles: true
+
+provenance:
+  mode: "neutral"                 # "neutral" for audio-only benchmarks | "verified" when signed metadata present
+  max_clock_skew_sec: 300.0
 
 quantum:
   device: "default.qubit"
-  diff_method: "parameter-shift"  # Verify gradients on 4-qubit prototype first
-  n_qubits: 4                     # Start with 4-qubit prototype; scale to 8 only after verification
-  n_layers: 2                     # Test L=1, 2, 3 in E7 ablations
-  entanglement: "ring"            # Options: ring | chain | none (non-entangling baseline)
-  shots: null                     # null = analytic state-vector; set integer (e.g. 1000) for E5/E7
-  adaptive_encoding: false        # Optional Section 6.5 extension (enable only after baseline works)
+  diff_method: "parameter-shift"
+  n_qubits: 4                     # Start with 4-qubit prototype; scale to 8 after gradient & baseline verification
+  n_layers: 2                     # Test L=1, 2, 3 in E7
+  entanglement: "cross_view_ring" # Options: cross_view_ring | cross_view_mesh | ring | chain | none
+  shots: null                     # null = analytic; integer (e.g. 1000) for finite-shot studies
+  adaptive_encoding: false
 
 training:
   batch_size: 32
-  epochs: 50
+  epochs: 40
   learning_rate: 0.005
   weight_decay: 0.0001
   early_stopping_patience: 8
   optimizer: "adam"
   loss: "bce_with_logits"
 
+uncertainty_and_trust:
+  mc_passes: 8
+  disagreement_threshold: 0.12
+  ood_percentile: 95.0
+  tau_low: 0.35
+  tau_high: 0.65
+
 evaluation:
-  level: "utterance"              # Report clearly: segment vs utterance aggregation
-  positive_class: "spoof"         # 1 = spoof, 0 = bona_fide
-  threshold_selection: "eer_val"  # Select operating threshold on validation split only
+  level: "utterance"
+  positive_class: "spoof"
+  threshold_selection: "eer_val"

@@ -1,0 +1,79 @@
+{
+  "model_type": "quantum",
+  "seed": 42,
+  "n_qubits_or_dims": 4,
+  "view_mapping": [
+    "spectral",
+    "temporal",
+    "prosodic",
+    "semantic"
+  ],
+  "trainable_params": 37,
+  "train_time_sec": 25.072,
+  "clipping_rate": {
+    "train": 0.0038860103626943004,
+    "val": 0.0196078431372549,
+    "test": 0.03494623655913978
+  },
+  "val_utterance_metrics": {
+    "eer": 0.2833333333333333,
+    "eer_threshold": 0.4822540432214737,
+    "operating_threshold": 0.4822540432214737,
+    "roc_auc": 0.7811111111111111,
+    "precision": 0.7096774193548387,
+    "recall": 0.7333333333333333,
+    "f1": 0.7213114754098361,
+    "accuracy": 0.7166666666666667,
+    "confusion_matrix": [
+      [
+        21,
+        9
+      ],
+      [
+        8,
+        22
+      ]
+    ]
+  },
+  "test_segment_metrics": {
+    "eer": 0.32308048103607767,
+    "eer_threshold": 0.5145089626312256,
+    "operating_threshold": 0.4822540432214737,
+    "roc_auc": 0.8011100832562442,
+    "precision": 0.6229508196721312,
+    "recall": 0.8085106382978723,
+    "f1": 0.7037037037037037,
+    "accuracy": 0.6559139784946236,
+    "confusion_matrix": [
+      [
+        23,
+        23
+      ],
+      [
+        9,
+        38
+      ]
+    ]
+  },
+  "test_utterance_metrics": {
+    "eer": 0.30000000000000004,
+    "eer_threshold": 0.5035192966461182,
+    "operating_threshold": 0.4822540432214737,
+    "roc_auc": 0.8333333333333335,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "f1": 0.7272727272727273,
+    "accuracy": 0.7,
+    "confusion_matrix": [
+      [
+        18,
+        12
+      ],
+      [
+        6,
+        24
+      ]
+    ]
+  },
+  "n_recording_trust_reports": 60
+}

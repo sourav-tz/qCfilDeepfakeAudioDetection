@@ -1,0 +1,31 @@
+{
+  "model_type": "classical_matched",
+  "seed": 42,
+  "trainable_params": 19,
+  "train_time_sec": 0.05,
+  "clipping_rate": {
+    "train": 0.0,
+    "val": 0.0125,
+    "test": 0.0
+  },
+  "test_metrics": {
+    "eer": 0.5,
+    "eer_threshold": 0.5188756585121155,
+    "operating_threshold": 0.5222653150558472,
+    "roc_auc": 0.5874999999999999,
+    "precision": 0.5333333333333333,
+    "recall": 0.4,
+    "f1": 0.45714285714285713,
+    "accuracy": 0.525,
+    "confusion_matrix": [
+      [
+        13,
+        7
+      ],
+      [
+        12,
+        8
+      ]
+    ]
+  }
+}

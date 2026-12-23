@@ -29,6 +29,7 @@ def main() -> None:
     # Verify 4-qubit prototype parameter-shift gradients against finite differences
     torch.manual_seed(42)
     model = QCFILHybridClassifier(n_qubits=4, n_layers=2, entanglement="ring", diff_method="parameter-shift")
+    model.eval()
     x = torch.tensor([[0.4, 1.1, 2.0, 2.7]], dtype=torch.float32)
     y = torch.tensor([1.0], dtype=torch.float32)
 

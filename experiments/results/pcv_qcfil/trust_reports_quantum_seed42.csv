@@ -1,0 +1,61 @@
+source_utterance,n_segments,mean_p_spoof,max_p_spoof,segment_disagreement,mean_uncertainty_score,max_ood_distance,provenance_status,trust_level,rationale
+LA_E_2714189,2,0.5315,0.5369,0.0054,0.052,1.4416,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.531 in [0.35, 0.65)); deferred for review."
+LA_E_9050668,2,0.4742,0.622,0.1478,0.12,1.497,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.474 in [0.35, 0.65)); deferred for review."
+LA_E_2796337,2,0.8329,0.8466,0.0137,0.272,2.7523,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.833 >= 0.65; provenance=Unverified).
+LA_E_6300618,1,0.6356,0.6356,0.0,0.0449,1.6482,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.636 in [0.35, 0.65)); deferred for review."
+LA_E_2668417,2,0.521,0.5259,0.0049,0.1628,3.2609,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.521 in [0.35, 0.65)); deferred for review."
+LA_E_7677282,1,0.6501,0.6501,0.0,0.1564,1.1453,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.650 >= 0.65; provenance=Unverified).
+LA_E_6468342,1,0.7998,0.7998,0.0,0.3295,2.7157,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.800 >= 0.65; provenance=Unverified).
+LA_E_4245663,1,0.7491,0.7491,0.0,0.2374,2.2215,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.749 >= 0.65; provenance=Unverified).
+LA_E_2929931,1,0.4869,0.4869,0.0,0.0975,1.2926,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.487 in [0.35, 0.65)); deferred for review."
+LA_E_1359779,2,0.7925,0.8058,0.0132,0.2493,2.6754,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.793 >= 0.65; provenance=Unverified).
+LA_E_5707367,2,0.4507,0.5116,0.0609,0.1206,1.7394,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.451 in [0.35, 0.65)); deferred for review."
+LA_E_7634666,2,0.7087,0.7563,0.0476,0.1871,2.1867,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.709 >= 0.65; provenance=Unverified).
+LA_E_6616034,1,0.7477,0.7477,0.0,0.0412,1.9502,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.748 >= 0.65; provenance=Unverified).
+LA_E_1357107,1,0.5216,0.5216,0.0,0.0557,1.1117,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.522 in [0.35, 0.65)); deferred for review."
+LA_E_3984224,2,0.7157,0.7824,0.0667,0.399,4.1477,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.716; provenance=Unverified).
+LA_E_5041287,2,0.3516,0.4535,0.1019,0.2428,3.5447,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.352; provenance=Unverified).
+LA_E_6619416,1,0.5518,0.5518,0.0,0.1306,1.0478,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.552 in [0.35, 0.65)); deferred for review."
+LA_E_8353060,2,0.3514,0.4477,0.0964,0.1703,3.5301,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.351; provenance=Unverified).
+LA_E_1019903,2,0.7012,0.7037,0.0026,0.0807,2.0191,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.701 >= 0.65; provenance=Unverified).
+LA_E_7531986,2,0.3557,0.4125,0.0568,0.3413,3.1296,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.356 in [0.35, 0.65)); deferred for review."
+LA_E_4553648,2,0.494,0.6731,0.1792,0.4043,3.274,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.494; provenance=Unverified).
+LA_E_3623417,1,0.4335,0.4335,0.0,0.149,1.3474,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.433 in [0.35, 0.65)); deferred for review."
+LA_E_1251195,1,0.7495,0.7495,0.0,0.1214,1.7763,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.750 >= 0.65; provenance=Unverified).
+LA_E_6936076,2,0.4745,0.6425,0.168,0.2676,2.6567,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.475; provenance=Unverified).
+LA_E_7073340,2,0.4066,0.518,0.1114,0.231,2.0339,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.407 in [0.35, 0.65)); deferred for review."
+LA_E_5862272,2,0.5986,0.6875,0.0889,0.1561,2.5208,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.599 in [0.35, 0.65)); deferred for review."
+LA_E_7369736,2,0.4061,0.4976,0.0916,0.3732,3.1386,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.406 in [0.35, 0.65)); deferred for review."
+LA_E_8278378,1,0.4805,0.4805,0.0,0.0779,1.0923,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.481 in [0.35, 0.65)); deferred for review."
+LA_E_4232439,2,0.4793,0.4876,0.0082,0.1321,2.944,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.479 in [0.35, 0.65)); deferred for review."
+LA_E_9551279,1,0.5008,0.5008,0.0,0.0825,1.8169,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.501 in [0.35, 0.65)); deferred for review."
+LA_E_4680097,2,0.3865,0.5145,0.128,0.2383,3.9271,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.387; provenance=Unverified).
+LA_E_5479759,1,0.4441,0.4441,0.0,0.068,0.906,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.444 in [0.35, 0.65)); deferred for review."
+LA_E_8123735,1,0.4463,0.4463,0.0,0.112,1.4534,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.446 in [0.35, 0.65)); deferred for review."
+LA_E_9648847,1,0.4425,0.4425,0.0,0.1033,2.3661,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.443 in [0.35, 0.65)); deferred for review."
+LA_E_4446740,1,0.555,0.555,0.0,0.0536,1.2807,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.555 in [0.35, 0.65)); deferred for review."
+LA_E_4511907,2,0.6748,0.7083,0.0334,0.1074,1.9514,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.675 >= 0.65; provenance=Unverified).
+LA_E_4741993,2,0.5591,0.5657,0.0066,0.0342,1.2479,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.559 in [0.35, 0.65)); deferred for review."
+LA_E_2252611,2,0.6505,0.7245,0.074,0.1304,2.0044,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.651 >= 0.65; provenance=Unverified).
+LA_E_3675565,2,0.7864,0.838,0.0516,0.1705,2.5525,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.786 >= 0.65; provenance=Unverified).
+LA_E_1125558,2,0.6009,0.6051,0.0042,0.1065,1.4713,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.601 in [0.35, 0.65)); deferred for review."
+LA_E_5929285,2,0.7217,0.7271,0.0055,0.5163,3.9732,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.722; provenance=Unverified).
+LA_E_8624167,2,0.4063,0.5558,0.1494,0.069,2.0069,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.406 in [0.35, 0.65)); deferred for review."
+LA_E_6531800,1,0.3594,0.3594,0.0,0.1871,1.3781,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.359 in [0.35, 0.65)); deferred for review."
+LA_E_6677864,1,0.5408,0.5408,0.0,0.0086,1.3984,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.541 in [0.35, 0.65)); deferred for review."
+LA_E_1839822,2,0.4201,0.5111,0.091,0.2587,2.1269,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.420 in [0.35, 0.65)); deferred for review."
+LA_E_7592843,1,0.6353,0.6353,0.0,0.0957,0.8976,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.635 in [0.35, 0.65)); deferred for review."
+LA_E_9394007,2,0.3372,0.3764,0.0392,0.2115,3.6262,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.337; provenance=Unverified).
+LA_E_4502910,2,0.5007,0.6869,0.1862,0.4175,3.6066,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.501; provenance=Unverified).
+LA_E_1631584,1,0.6237,0.6237,0.0,0.0388,1.2712,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.624 in [0.35, 0.65)); deferred for review."
+LA_E_3212084,1,0.4589,0.4589,0.0,0.0517,1.9747,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.459 in [0.35, 0.65)); deferred for review."
+LA_E_5257092,1,0.5035,0.5035,0.0,0.1477,1.879,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.504 in [0.35, 0.65)); deferred for review."
+LA_E_7945785,2,0.5807,0.6707,0.09,0.3182,4.7151,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.581; provenance=Unverified).
+LA_E_2387062,1,0.4501,0.4501,0.0,0.118,1.7424,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.450 in [0.35, 0.65)); deferred for review."
+LA_E_9628842,2,0.4613,0.6011,0.1398,0.1586,1.5023,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.461 in [0.35, 0.65)); deferred for review."
+LA_E_2368562,2,0.3784,0.3861,0.0077,0.0671,1.566,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.378 in [0.35, 0.65)); deferred for review."
+LA_E_1760881,1,0.6815,0.6815,0.0,0.1401,1.8238,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.681 >= 0.65; provenance=Unverified).
+LA_E_6488985,1,0.5009,0.5009,0.0,0.0939,1.2109,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.501 in [0.35, 0.65)); deferred for review."
+LA_E_1921321,1,0.4108,0.4108,0.0,0.1109,1.6586,Unverified,Uncertain / Unknown,"Borderline acoustic score (0.411 in [0.35, 0.65)); deferred for review."
+LA_E_2222897,1,0.6851,0.6851,0.0,0.1668,1.4879,Unverified,Confirmed DeepFake,Strong synthetic acoustic evidence (p_spoof=0.685 >= 0.65; provenance=Unverified).
+LA_E_7322638,2,0.5023,0.7137,0.2114,0.3613,2.9637,Unverified,Uncertain / Unknown,High predictive disagreement or OOD signal detected (p_spoof=0.502; provenance=Unverified).

@@ -1,0 +1,1958 @@
+[
+  {
+    "source_utterance": "LA_E_2714189",
+    "n_segments": 2,
+    "mean_p_spoof": 0.48007558286190033,
+    "max_p_spoof": 0.4947357475757599,
+    "segment_disagreement": 0.014660164713859558,
+    "mean_uncertainty_score": 1.8626452913395042e-07,
+    "max_ood_distance": 1.4810225633280751,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.480 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2714189_seg00",
+        "source_utterance": "LA_E_2714189",
+        "p_spoof": 0.46541541814804077,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 1.0883016662149139,
+        "uncertainty_score": 2.483527055119339e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.465 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_2714189_seg01",
+        "source_utterance": "LA_E_2714189",
+        "p_spoof": 0.4947357475757599,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.4810225633280751,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.495 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_9050668",
+    "n_segments": 2,
+    "mean_p_spoof": 0.5009035915136337,
+    "max_p_spoof": 0.6466454863548279,
+    "segment_disagreement": 0.14574189484119415,
+    "mean_uncertainty_score": 0.09783017572816677,
+    "max_ood_distance": 2.934039168434767,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.501 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_9050668_seg00",
+        "source_utterance": "LA_E_9050668",
+        "p_spoof": 0.3551616966724396,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.3221487030556627,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.355 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_9050668_seg01",
+        "source_utterance": "LA_E_9050668",
+        "p_spoof": 0.6466454863548279,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 2.934039168434767,
+        "uncertainty_score": 0.19566022727998078,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.647 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2796337",
+    "n_segments": 2,
+    "mean_p_spoof": 0.7029282748699188,
+    "max_p_spoof": 0.7111986875534058,
+    "segment_disagreement": 0.008270412683486938,
+    "mean_uncertainty_score": 0.0749468643473474,
+    "max_ood_distance": 2.173993901056436,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.703 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_2796337_seg00",
+        "source_utterance": "LA_E_2796337",
+        "p_spoof": 0.7111986875534058,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 2.1046333412271903,
+        "uncertainty_score": 0.06967929715058602,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.711 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_2796337_seg01",
+        "source_utterance": "LA_E_2796337",
+        "p_spoof": 0.6946578621864319,
+        "disagreement": 0.0,
+        "ood_distance": 2.173993901056436,
+        "uncertainty_score": 0.08021443154410879,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.695 >= 0.65; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6300618",
+    "n_segments": 1,
+    "mean_p_spoof": 0.6075766682624817,
+    "max_p_spoof": 0.6075766682624817,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.31830778349403677,
+    "max_ood_distance": 3.741501089039788,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.608; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_6300618_seg00",
+        "source_utterance": "LA_E_6300618",
+        "p_spoof": 0.6075766682624817,
+        "disagreement": 0.0,
+        "ood_distance": 3.741501089039788,
+        "uncertainty_score": 0.31830778349403677,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.608; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2668417",
+    "n_segments": 2,
+    "mean_p_spoof": 0.4590051621198654,
+    "max_p_spoof": 0.467472106218338,
+    "segment_disagreement": 0.008466944098472595,
+    "mean_uncertainty_score": 0.10603947963481783,
+    "max_ood_distance": 2.9248894815006627,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.459 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2668417_seg00",
+        "source_utterance": "LA_E_2668417",
+        "p_spoof": 0.467472106218338,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.7631385292924344,
+        "uncertainty_score": 0.017808505285837384,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.467 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_2668417_seg01",
+        "source_utterance": "LA_E_2668417",
+        "p_spoof": 0.4505382180213928,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 2.9248894815006627,
+        "uncertainty_score": 0.19427045398379827,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.451 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7677282",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5662450194358826,
+    "max_p_spoof": 0.5662450194358826,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.04950953797627616,
+    "max_ood_distance": 1.971845705906647,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.566 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_7677282_seg00",
+        "source_utterance": "LA_E_7677282",
+        "p_spoof": 0.5662450194358826,
+        "disagreement": 0.0,
+        "ood_distance": 1.971845705906647,
+        "uncertainty_score": 0.04950953797627616,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.566 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6468342",
+    "n_segments": 1,
+    "mean_p_spoof": 0.7152561545372009,
+    "max_p_spoof": 0.7152561545372009,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.13565287202920046,
+    "max_ood_distance": 2.5389758039303674,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.715 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_6468342_seg00",
+        "source_utterance": "LA_E_6468342",
+        "p_spoof": 0.7152561545372009,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 2.5389758039303674,
+        "uncertainty_score": 0.13565287202920046,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.715 >= 0.65; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4245663",
+    "n_segments": 1,
+    "mean_p_spoof": 0.6491513848304749,
+    "max_p_spoof": 0.6491513848304749,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.377886670345137,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.649 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_4245663_seg00",
+        "source_utterance": "LA_E_4245663",
+        "p_spoof": 0.6491513848304749,
+        "disagreement": 0.0,
+        "ood_distance": 1.377886670345137,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.649 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2929931",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4960336685180664,
+    "max_p_spoof": 0.4960336685180664,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 0.9266770097341295,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.496 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2929931_seg00",
+        "source_utterance": "LA_E_2929931",
+        "p_spoof": 0.4960336685180664,
+        "disagreement": 0.0,
+        "ood_distance": 0.9266770097341295,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.496 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1359779",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6935112476348877,
+    "max_p_spoof": 0.720822811126709,
+    "segment_disagreement": 0.02731156349182129,
+    "mean_uncertainty_score": 0.10386459874161189,
+    "max_ood_distance": 3.0091620831484485,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.694 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_1359779_seg00",
+        "source_utterance": "LA_E_1359779",
+        "p_spoof": 0.720822811126709,
+        "disagreement": 0.0,
+        "ood_distance": 3.0091620831484485,
+        "uncertainty_score": 0.2070706229801681,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.721 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_1359779_seg01",
+        "source_utterance": "LA_E_1359779",
+        "p_spoof": 0.6661996841430664,
+        "disagreement": 0.0,
+        "ood_distance": 1.6502313653252725,
+        "uncertainty_score": 0.0006585745030556756,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.666 >= 0.65; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5707367",
+    "n_segments": 2,
+    "mean_p_spoof": 0.45281267166137695,
+    "max_p_spoof": 0.49349185824394226,
+    "segment_disagreement": 0.04067918658256531,
+    "mean_uncertainty_score": 0.050656581894739316,
+    "max_ood_distance": 2.3128983246103667,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.453 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_5707367_seg00",
+        "source_utterance": "LA_E_5707367",
+        "p_spoof": 0.49349185824394226,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.6154033676775557,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.493 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_5707367_seg01",
+        "source_utterance": "LA_E_5707367",
+        "p_spoof": 0.41213348507881165,
+        "disagreement": 0.0,
+        "ood_distance": 2.3128983246103667,
+        "uncertainty_score": 0.10131303961312588,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.412 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7634666",
+    "n_segments": 2,
+    "mean_p_spoof": 0.67902472615242,
+    "max_p_spoof": 0.6961073875427246,
+    "segment_disagreement": 0.017082661390304565,
+    "mean_uncertainty_score": 0.10018281071556479,
+    "max_ood_distance": 2.5317803959873797,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.679 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_7634666_seg00",
+        "source_utterance": "LA_E_7634666",
+        "p_spoof": 0.6961073875427246,
+        "disagreement": 0.0,
+        "ood_distance": 2.5317803959873797,
+        "uncertainty_score": 0.1345596916574736,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.696 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_7634666_seg01",
+        "source_utterance": "LA_E_7634666",
+        "p_spoof": 0.6619420647621155,
+        "disagreement": 0.0,
+        "ood_distance": 2.0791343432053395,
+        "uncertainty_score": 0.06580592977365596,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.662 >= 0.65; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6616034",
+    "n_segments": 1,
+    "mean_p_spoof": 0.6752113699913025,
+    "max_p_spoof": 0.6752113699913025,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.023957840343724668,
+    "max_ood_distance": 1.8036223654780745,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.675 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_6616034_seg00",
+        "source_utterance": "LA_E_6616034",
+        "p_spoof": 0.6752113699913025,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 1.8036223654780745,
+        "uncertainty_score": 0.023957840343724668,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.675 >= 0.65; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1357107",
+    "n_segments": 1,
+    "mean_p_spoof": 0.48586007952690125,
+    "max_p_spoof": 0.48586007952690125,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 1.2417635275596695e-07,
+    "max_ood_distance": 1.0007409296237837,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.486 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1357107_seg00",
+        "source_utterance": "LA_E_1357107",
+        "p_spoof": 0.48586007952690125,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.0007409296237837,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.486 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_3984224",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6504073739051819,
+    "max_p_spoof": 0.7041564583778381,
+    "segment_disagreement": 0.05374908447265625,
+    "mean_uncertainty_score": 0.22696882897723195,
+    "max_ood_distance": 3.2378670220340116,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.650 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_3984224_seg00",
+        "source_utterance": "LA_E_3984224",
+        "p_spoof": 0.7041564583778381,
+        "disagreement": 0.0,
+        "ood_distance": 3.0424584645484263,
+        "uncertainty_score": 0.21212810987151887,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.704 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_3984224_seg01",
+        "source_utterance": "LA_E_3984224",
+        "p_spoof": 0.5966582894325256,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 3.2378670220340116,
+        "uncertainty_score": 0.24180954808294503,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.597 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5041287",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3835188299417496,
+    "max_p_spoof": 0.5099378228187561,
+    "segment_disagreement": 0.12641899287700653,
+    "mean_uncertainty_score": 0.09392465066783517,
+    "max_ood_distance": 2.824718069707161,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.384 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_5041287_seg00",
+        "source_utterance": "LA_E_5041287",
+        "p_spoof": 0.5099378228187561,
+        "disagreement": 0.0,
+        "ood_distance": 1.7037944455004934,
+        "uncertainty_score": 0.008794430847094692,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.510 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_5041287_seg01",
+        "source_utterance": "LA_E_5041287",
+        "p_spoof": 0.25709983706474304,
+        "disagreement": 0.0,
+        "ood_distance": 2.824718069707161,
+        "uncertainty_score": 0.17905487048857566,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.257), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6619416",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5537740588188171,
+    "max_p_spoof": 0.5537740588188171,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.06239420673091728,
+    "max_ood_distance": 2.0566729836205244,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.554 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_6619416_seg00",
+        "source_utterance": "LA_E_6619416",
+        "p_spoof": 0.5537740588188171,
+        "disagreement": 0.0,
+        "ood_distance": 2.0566729836205244,
+        "uncertainty_score": 0.06239420673091728,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.554 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_8353060",
+    "n_segments": 2,
+    "mean_p_spoof": 0.31800615787506104,
+    "max_p_spoof": 0.3771374523639679,
+    "segment_disagreement": 0.05913129448890686,
+    "mean_uncertainty_score": 0.08228623942469232,
+    "max_ood_distance": 2.729371234295639,
+    "provenance_status": "Unverified",
+    "trust_level": "Untrusted",
+    "rationale": "Acoustic appears bona fide (p_spoof=0.318), but provenance is Unverified.",
+    "segments": [
+      {
+        "segment_id": "LA_E_8353060_seg00",
+        "source_utterance": "LA_E_8353060",
+        "p_spoof": 0.3771374523639679,
+        "disagreement": 0.0,
+        "ood_distance": 1.4668647366451686,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.377 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_8353060_seg01",
+        "source_utterance": "LA_E_8353060",
+        "p_spoof": 0.2588748633861542,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.729371234295639,
+        "uncertainty_score": 0.16457247884938464,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.259), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1019903",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6041343212127686,
+    "max_p_spoof": 0.60603928565979,
+    "segment_disagreement": 0.0019049644470214844,
+    "mean_uncertainty_score": 0.15395810039467606,
+    "max_ood_distance": 2.858499654313305,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.604 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1019903_seg00",
+        "source_utterance": "LA_E_1019903",
+        "p_spoof": 0.60603928565979,
+        "disagreement": 0.0,
+        "ood_distance": 2.858499654313305,
+        "uncertainty_score": 0.18418605634514873,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.606 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_1019903_seg01",
+        "source_utterance": "LA_E_1019903",
+        "p_spoof": 0.6022293567657471,
+        "disagreement": 0.0,
+        "ood_distance": 2.460483180166855,
+        "uncertainty_score": 0.12373014444420338,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.602 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7531986",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3684438318014145,
+    "max_p_spoof": 0.4721193015575409,
+    "segment_disagreement": 0.1036754697561264,
+    "mean_uncertainty_score": 0.0770943349524992,
+    "max_ood_distance": 2.6610093905971692,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.368 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_7531986_seg00",
+        "source_utterance": "LA_E_7531986",
+        "p_spoof": 0.4721193015575409,
+        "disagreement": 0.0,
+        "ood_distance": 1.2775526522044909,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.472 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_7531986_seg01",
+        "source_utterance": "LA_E_7531986",
+        "p_spoof": 0.2647683620452881,
+        "disagreement": 0.0,
+        "ood_distance": 2.6610093905971692,
+        "uncertainty_score": 0.1541886699049984,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.265), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4553648",
+    "n_segments": 2,
+    "mean_p_spoof": 0.4285840690135956,
+    "max_p_spoof": 0.5978443026542664,
+    "segment_disagreement": 0.16926023364067078,
+    "mean_uncertainty_score": 0.10826992624932391,
+    "max_ood_distance": 2.9267078310663766,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.429; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_4553648_seg00",
+        "source_utterance": "LA_E_4553648",
+        "p_spoof": 0.5978443026542664,
+        "disagreement": 0.0,
+        "ood_distance": 1.7906912902008596,
+        "uncertainty_score": 0.021993452317101647,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.598 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_4553648_seg01",
+        "source_utterance": "LA_E_4553648",
+        "p_spoof": 0.2593238353729248,
+        "disagreement": 0.0,
+        "ood_distance": 2.9267078310663766,
+        "uncertainty_score": 0.19454640018154618,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.259), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_3623417",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4171251654624939,
+    "max_p_spoof": 0.4171251654624939,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 2.483527055119339e-07,
+    "max_ood_distance": 0.800232866530118,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.417 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_3623417_seg00",
+        "source_utterance": "LA_E_3623417",
+        "p_spoof": 0.4171251654624939,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 0.800232866530118,
+        "uncertainty_score": 2.483527055119339e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.417 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1251195",
+    "n_segments": 1,
+    "mean_p_spoof": 0.6465353965759277,
+    "max_p_spoof": 0.6465353965759277,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.19682040032984288,
+    "max_ood_distance": 2.9416788982916384,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.647 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1251195_seg00",
+        "source_utterance": "LA_E_1251195",
+        "p_spoof": 0.6465353965759277,
+        "disagreement": 0.0,
+        "ood_distance": 2.9416788982916384,
+        "uncertainty_score": 0.19682040032984288,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.647 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6936076",
+    "n_segments": 2,
+    "mean_p_spoof": 0.5069978386163712,
+    "max_p_spoof": 0.6564405560493469,
+    "segment_disagreement": 0.14944271743297577,
+    "mean_uncertainty_score": 0.14661821173543124,
+    "max_ood_distance": 2.834377229816777,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.507 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_6936076_seg00",
+        "source_utterance": "LA_E_6936076",
+        "p_spoof": 0.6564405560493469,
+        "disagreement": 0.0,
+        "ood_distance": 2.834377229816777,
+        "uncertainty_score": 0.18052202918816557,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.656 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_6936076_seg01",
+        "source_utterance": "LA_E_6936076",
+        "p_spoof": 0.3575551211833954,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.387959264378786,
+        "uncertainty_score": 0.11271439428269692,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.358 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7073340",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3994266390800476,
+    "max_p_spoof": 0.4873614013195038,
+    "segment_disagreement": 0.08793476223945618,
+    "mean_uncertainty_score": 6.208817637798347e-08,
+    "max_ood_distance": 1.5975365887384916,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.399 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_7073340_seg00",
+        "source_utterance": "LA_E_7073340",
+        "p_spoof": 0.4873614013195038,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 0.8765604296616359,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.487 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_7073340_seg01",
+        "source_utterance": "LA_E_7073340",
+        "p_spoof": 0.31149187684059143,
+        "disagreement": 0.0,
+        "ood_distance": 1.5975365887384916,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.311), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5862272",
+    "n_segments": 2,
+    "mean_p_spoof": 0.5461961030960083,
+    "max_p_spoof": 0.6186201572418213,
+    "segment_disagreement": 0.07242405414581299,
+    "mean_uncertainty_score": 0.3261789697535569,
+    "max_ood_distance": 4.022362208758334,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.546; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_5862272_seg00",
+        "source_utterance": "LA_E_5862272",
+        "p_spoof": 0.6186201572418213,
+        "disagreement": 0.0,
+        "ood_distance": 3.564281175081143,
+        "uncertainty_score": 0.2913893210651808,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.619; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_5862272_seg01",
+        "source_utterance": "LA_E_5862272",
+        "p_spoof": 0.4737720489501953,
+        "disagreement": 0.0,
+        "ood_distance": 4.022362208758334,
+        "uncertainty_score": 0.36096861844193306,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.474; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7369736",
+    "n_segments": 2,
+    "mean_p_spoof": 0.35993102192878723,
+    "max_p_spoof": 0.4631498157978058,
+    "segment_disagreement": 0.10321879386901855,
+    "mean_uncertainty_score": 0.14714769026880845,
+    "max_ood_distance": 3.095603557713957,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.360 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_7369736_seg00",
+        "source_utterance": "LA_E_7369736",
+        "p_spoof": 0.4631498157978058,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.1337046675287312,
+        "uncertainty_score": 0.07409490361829424,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.463 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_7369736_seg01",
+        "source_utterance": "LA_E_7369736",
+        "p_spoof": 0.2567122280597687,
+        "disagreement": 0.0,
+        "ood_distance": 3.095603557713957,
+        "uncertainty_score": 0.22020047691932265,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.257), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_8278378",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4141090214252472,
+    "max_p_spoof": 0.4141090214252472,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.1991619237652922,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.414 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_8278378_seg00",
+        "source_utterance": "LA_E_8278378",
+        "p_spoof": 0.4141090214252472,
+        "disagreement": 0.0,
+        "ood_distance": 1.1991619237652922,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.414 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4232439",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3983079195022583,
+    "max_p_spoof": 0.4328790009021759,
+    "segment_disagreement": 0.0345710813999176,
+    "mean_uncertainty_score": 0.11276787865603866,
+    "max_ood_distance": 2.8939067706239836,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.398 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_4232439_seg00",
+        "source_utterance": "LA_E_4232439",
+        "p_spoof": 0.4328790009021759,
+        "disagreement": 0.0,
+        "ood_distance": 1.882716813210795,
+        "uncertainty_score": 0.035971484064802606,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.433 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_4232439_seg01",
+        "source_utterance": "LA_E_4232439",
+        "p_spoof": 0.3637368381023407,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.8939067706239836,
+        "uncertainty_score": 0.1895642732472747,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.364 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_9551279",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4964398741722107,
+    "max_p_spoof": 0.4964398741722107,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.055537574837483616,
+    "max_ood_distance": 2.011530965426337,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.496 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_9551279_seg00",
+        "source_utterance": "LA_E_9551279",
+        "p_spoof": 0.4964398741722107,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.011530965426337,
+        "uncertainty_score": 0.055537574837483616,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.496 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4680097",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3532402068376541,
+    "max_p_spoof": 0.45203617215156555,
+    "segment_disagreement": 0.09879596531391144,
+    "mean_uncertainty_score": 0.10045994543277573,
+    "max_ood_distance": 2.968668231799549,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.353 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_4680097_seg00",
+        "source_utterance": "LA_E_4680097",
+        "p_spoof": 0.45203617215156555,
+        "disagreement": 0.0,
+        "ood_distance": 1.058220505352276,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.452 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_4680097_seg01",
+        "source_utterance": "LA_E_4680097",
+        "p_spoof": 0.2544442415237427,
+        "disagreement": 0.0,
+        "ood_distance": 2.968668231799549,
+        "uncertainty_score": 0.20091989086555145,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.254), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5479759",
+    "n_segments": 1,
+    "mean_p_spoof": 0.3976947069168091,
+    "max_p_spoof": 0.3976947069168091,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.1165911461100795,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.398 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_5479759_seg00",
+        "source_utterance": "LA_E_5479759",
+        "p_spoof": 0.3976947069168091,
+        "disagreement": 0.0,
+        "ood_distance": 1.1165911461100795,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.398 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_8123735",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4531550705432892,
+    "max_p_spoof": 0.4531550705432892,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 1.2417635275596695e-07,
+    "max_ood_distance": 1.0130556835674138,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.453 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_8123735_seg00",
+        "source_utterance": "LA_E_8123735",
+        "p_spoof": 0.4531550705432892,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.0130556835674138,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.453 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_9648847",
+    "n_segments": 1,
+    "mean_p_spoof": 0.34538766741752625,
+    "max_p_spoof": 0.34538766741752625,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0587564338410953,
+    "max_ood_distance": 2.032722588728475,
+    "provenance_status": "Unverified",
+    "trust_level": "Untrusted",
+    "rationale": "Acoustic appears bona fide (p_spoof=0.345), but provenance is Unverified.",
+    "segments": [
+      {
+        "segment_id": "LA_E_9648847_seg00",
+        "source_utterance": "LA_E_9648847",
+        "p_spoof": 0.34538766741752625,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.032722588728475,
+        "uncertainty_score": 0.0587564338410953,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.345), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4446740",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5183475613594055,
+    "max_p_spoof": 0.5183475613594055,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.0847970614836746,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.518 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_4446740_seg00",
+        "source_utterance": "LA_E_4446740",
+        "p_spoof": 0.5183475613594055,
+        "disagreement": 0.0,
+        "ood_distance": 1.0847970614836746,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.518 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4511907",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6336903870105743,
+    "max_p_spoof": 0.6690068244934082,
+    "segment_disagreement": 0.03531643748283386,
+    "mean_uncertainty_score": 0.20190016448404907,
+    "max_ood_distance": 3.647098213803432,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.634; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_4511907_seg00",
+        "source_utterance": "LA_E_4511907",
+        "p_spoof": 0.6690068244934082,
+        "disagreement": 0.0,
+        "ood_distance": 3.647098213803432,
+        "uncertainty_score": 0.30396864861092865,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.669; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_4511907_seg01",
+        "source_utterance": "LA_E_4511907",
+        "p_spoof": 0.5983739495277405,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 2.3031440389181026,
+        "uncertainty_score": 0.0998316803571695,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.598 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4741993",
+    "n_segments": 2,
+    "mean_p_spoof": 0.5918917655944824,
+    "max_p_spoof": 0.5968928933143616,
+    "segment_disagreement": 0.00500112771987915,
+    "mean_uncertainty_score": 0.0058190641660091635,
+    "max_ood_distance": 1.7140634627050455,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.592 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_4741993_seg00",
+        "source_utterance": "LA_E_4741993",
+        "p_spoof": 0.5868906378746033,
+        "disagreement": 0.0,
+        "ood_distance": 1.6543466501518613,
+        "uncertainty_score": 0.0012836574156590008,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.587 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_4741993_seg01",
+        "source_utterance": "LA_E_4741993",
+        "p_spoof": 0.5968928933143616,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 1.7140634627050455,
+        "uncertainty_score": 0.010354470916359326,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.597 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2252611",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6329564154148102,
+    "max_p_spoof": 0.6774214506149292,
+    "segment_disagreement": 0.04446503520011902,
+    "mean_uncertainty_score": 0.16381170628719277,
+    "max_ood_distance": 3.6576863722476665,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.633; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_2252611_seg00",
+        "source_utterance": "LA_E_2252611",
+        "p_spoof": 0.6774214506149292,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 3.6576863722476665,
+        "uncertainty_score": 0.305577163996979,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.677; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_2252611_seg01",
+        "source_utterance": "LA_E_2252611",
+        "p_spoof": 0.5884913802146912,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 1.7910372436775146,
+        "uncertainty_score": 0.022046248577406558,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.588 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_3675565",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6727796494960785,
+    "max_p_spoof": 0.6981210708618164,
+    "segment_disagreement": 0.025341421365737915,
+    "mean_uncertainty_score": 0.1310941087739036,
+    "max_ood_distance": 2.9437265535946997,
+    "provenance_status": "Unverified",
+    "trust_level": "Confirmed DeepFake",
+    "rationale": "Strong synthetic acoustic evidence (p_spoof=0.673 >= 0.65; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_3675565_seg00",
+        "source_utterance": "LA_E_3675565",
+        "p_spoof": 0.6981210708618164,
+        "disagreement": 0.0,
+        "ood_distance": 2.074202337816196,
+        "uncertainty_score": 0.06505679273368675,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.698 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_3675565_seg01",
+        "source_utterance": "LA_E_3675565",
+        "p_spoof": 0.6474382281303406,
+        "disagreement": 0.0,
+        "ood_distance": 2.9437265535946997,
+        "uncertainty_score": 0.19713142481412044,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.647 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1125558",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6014017462730408,
+    "max_p_spoof": 0.6028285622596741,
+    "segment_disagreement": 0.0014268159866333008,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.3709564528552067,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.601 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1125558_seg00",
+        "source_utterance": "LA_E_1125558",
+        "p_spoof": 0.5999749302864075,
+        "disagreement": 0.0,
+        "ood_distance": 1.1958472283779529,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.600 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_1125558_seg01",
+        "source_utterance": "LA_E_1125558",
+        "p_spoof": 0.6028285622596741,
+        "disagreement": 0.0,
+        "ood_distance": 1.3709564528552067,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.603 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5929285",
+    "n_segments": 2,
+    "mean_p_spoof": 0.6805646121501923,
+    "max_p_spoof": 0.6836394667625427,
+    "segment_disagreement": 0.003074854612350464,
+    "mean_uncertainty_score": 0.22798509161333658,
+    "max_ood_distance": 3.3118365686259423,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.681; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_5929285_seg00",
+        "source_utterance": "LA_E_5929285",
+        "p_spoof": 0.6774897575378418,
+        "disagreement": 0.0,
+        "ood_distance": 2.9818718505016553,
+        "uncertainty_score": 0.20292542797488855,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Confirmed DeepFake",
+        "rationale": "Strong synthetic acoustic evidence (p_spoof=0.677 >= 0.65; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_5929285_seg01",
+        "source_utterance": "LA_E_5929285",
+        "p_spoof": 0.6836394667625427,
+        "disagreement": 0.0,
+        "ood_distance": 3.3118365686259423,
+        "uncertainty_score": 0.2530447552517846,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.684; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_8624167",
+    "n_segments": 2,
+    "mean_p_spoof": 0.3887359946966171,
+    "max_p_spoof": 0.48371005058288574,
+    "segment_disagreement": 0.09497405588626862,
+    "mean_uncertainty_score": 6.208817637798347e-08,
+    "max_ood_distance": 1.4568867177637386,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.389 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_8624167_seg00",
+        "source_utterance": "LA_E_8624167",
+        "p_spoof": 0.48371005058288574,
+        "disagreement": 0.0,
+        "ood_distance": 1.3885393421536762,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.484 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_8624167_seg01",
+        "source_utterance": "LA_E_8624167",
+        "p_spoof": 0.2937619388103485,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.4568867177637386,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.294), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6531800",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4054281413555145,
+    "max_p_spoof": 0.4054281413555145,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.4716272759389062,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.405 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_6531800_seg00",
+        "source_utterance": "LA_E_6531800",
+        "p_spoof": 0.4054281413555145,
+        "disagreement": 0.0,
+        "ood_distance": 1.4716272759389062,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.405 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6677864",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5621448159217834,
+    "max_p_spoof": 0.5621448159217834,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.6025668113400937,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.562 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_6677864_seg00",
+        "source_utterance": "LA_E_6677864",
+        "p_spoof": 0.5621448159217834,
+        "disagreement": 0.0,
+        "ood_distance": 1.6025668113400937,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.562 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1839822",
+    "n_segments": 2,
+    "mean_p_spoof": 0.41474011540412903,
+    "max_p_spoof": 0.5484204888343811,
+    "segment_disagreement": 0.13368037343025208,
+    "mean_uncertainty_score": 0.036500131455967894,
+    "max_ood_distance": 2.126497192776717,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.415 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1839822_seg00",
+        "source_utterance": "LA_E_1839822",
+        "p_spoof": 0.28105974197387695,
+        "disagreement": 0.0,
+        "ood_distance": 2.126497192776717,
+        "uncertainty_score": 0.07300001455923028,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.281), but provenance is Unverified."
+      },
+      {
+        "segment_id": "LA_E_1839822_seg01",
+        "source_utterance": "LA_E_1839822",
+        "p_spoof": 0.5484204888343811,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 1.1077384479650123,
+        "uncertainty_score": 2.483527055119339e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.548 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7592843",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5568813681602478,
+    "max_p_spoof": 0.5568813681602478,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.10778554656340528,
+    "max_ood_distance": 2.3555106070858924,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.557 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_7592843_seg00",
+        "source_utterance": "LA_E_7592843",
+        "p_spoof": 0.5568813681602478,
+        "disagreement": 0.0,
+        "ood_distance": 2.3555106070858924,
+        "uncertainty_score": 0.10778554656340528,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.557 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_9394007",
+    "n_segments": 2,
+    "mean_p_spoof": 0.339991956949234,
+    "max_p_spoof": 0.4297201931476593,
+    "segment_disagreement": 0.08972823619842529,
+    "mean_uncertainty_score": 0.13411504021584592,
+    "max_ood_distance": 3.411809589834235,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.340; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_9394007_seg00",
+        "source_utterance": "LA_E_9394007",
+        "p_spoof": 0.4297201931476593,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.12117332072573,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.430 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_9394007_seg01",
+        "source_utterance": "LA_E_9394007",
+        "p_spoof": 0.2502637207508087,
+        "disagreement": 0.0,
+        "ood_distance": 3.411809589834235,
+        "uncertainty_score": 0.2682299562553391,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.250; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_4502910",
+    "n_segments": 2,
+    "mean_p_spoof": 0.44463111460208893,
+    "max_p_spoof": 0.629584014415741,
+    "segment_disagreement": 0.18495289981365204,
+    "mean_uncertainty_score": 0.0846754514529934,
+    "max_ood_distance": 2.663532437735952,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.445; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_4502910_seg00",
+        "source_utterance": "LA_E_4502910",
+        "p_spoof": 0.2596782147884369,
+        "disagreement": 0.0,
+        "ood_distance": 2.663532437735952,
+        "uncertainty_score": 0.15457190307611596,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.260), but provenance is Unverified."
+      },
+      {
+        "segment_id": "LA_E_4502910_seg01",
+        "source_utterance": "LA_E_4502910",
+        "p_spoof": 0.629584014415741,
+        "disagreement": 0.0,
+        "ood_distance": 1.7431943481884804,
+        "uncertainty_score": 0.014778999829870854,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.630 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1631584",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5893213748931885,
+    "max_p_spoof": 0.5893213748931885,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.010762963461005137,
+    "max_ood_distance": 1.7167544420598817,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.589 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1631584_seg00",
+        "source_utterance": "LA_E_1631584",
+        "p_spoof": 0.5893213748931885,
+        "disagreement": 0.0,
+        "ood_distance": 1.7167544420598817,
+        "uncertainty_score": 0.010762963461005137,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.589 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_3212084",
+    "n_segments": 1,
+    "mean_p_spoof": 0.44116732478141785,
+    "max_p_spoof": 0.44116732478141785,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.17015271815156174,
+    "max_ood_distance": 2.7661091992375133,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.441 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_3212084_seg00",
+        "source_utterance": "LA_E_3212084",
+        "p_spoof": 0.44116732478141785,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 2.7661091992375133,
+        "uncertainty_score": 0.17015271815156174,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.441 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_5257092",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4840591549873352,
+    "max_p_spoof": 0.4840591549873352,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 1.2417635275596695e-07,
+    "max_ood_distance": 1.5893125342781391,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.484 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_5257092_seg00",
+        "source_utterance": "LA_E_5257092",
+        "p_spoof": 0.4840591549873352,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.5893125342781391,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.484 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7945785",
+    "n_segments": 2,
+    "mean_p_spoof": 0.46981240808963776,
+    "max_p_spoof": 0.6267075538635254,
+    "segment_disagreement": 0.15689514577388763,
+    "mean_uncertainty_score": 0.14200034753004318,
+    "max_ood_distance": 3.2946379914476522,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.470; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_7945785_seg00",
+        "source_utterance": "LA_E_7945785",
+        "p_spoof": 0.6267075538635254,
+        "disagreement": 0.0,
+        "ood_distance": 1.8668951417793416,
+        "uncertainty_score": 0.03356828310123222,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.627 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_7945785_seg01",
+        "source_utterance": "LA_E_7945785",
+        "p_spoof": 0.3129172623157501,
+        "disagreement": 0.0,
+        "ood_distance": 3.2946379914476522,
+        "uncertainty_score": 0.25043241195885413,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.313; provenance=Unverified)."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2387062",
+    "n_segments": 1,
+    "mean_p_spoof": 0.398232102394104,
+    "max_p_spoof": 0.398232102394104,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.6291667301491188,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.398 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2387062_seg00",
+        "source_utterance": "LA_E_2387062",
+        "p_spoof": 0.398232102394104,
+        "disagreement": 0.0,
+        "ood_distance": 1.6291667301491188,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.398 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_9628842",
+    "n_segments": 2,
+    "mean_p_spoof": 0.4261021763086319,
+    "max_p_spoof": 0.5283454060554504,
+    "segment_disagreement": 0.10224322974681854,
+    "mean_uncertainty_score": 0.04878413366940246,
+    "max_ood_distance": 2.2693862698706906,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.426 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_9628842_seg00",
+        "source_utterance": "LA_E_9628842",
+        "p_spoof": 0.5283454060554504,
+        "disagreement": 0.0,
+        "ood_distance": 1.6647536239694536,
+        "uncertainty_score": 0.002864403774515245,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.528 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_9628842_seg01",
+        "source_utterance": "LA_E_9628842",
+        "p_spoof": 0.32385894656181335,
+        "disagreement": 0.0,
+        "ood_distance": 2.2693862698706906,
+        "uncertainty_score": 0.09470386356428967,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.324), but provenance is Unverified."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2368562",
+    "n_segments": 2,
+    "mean_p_spoof": 0.39348937571048737,
+    "max_p_spoof": 0.424486368894577,
+    "segment_disagreement": 0.03099699318408966,
+    "mean_uncertainty_score": 6.208817637798347e-08,
+    "max_ood_distance": 1.522124170759924,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.393 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2368562_seg00",
+        "source_utterance": "LA_E_2368562",
+        "p_spoof": 0.424486368894577,
+        "disagreement": 0.0,
+        "ood_distance": 1.0837076294523065,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.424 in [0.35, 0.65)); deferred for review."
+      },
+      {
+        "segment_id": "LA_E_2368562_seg01",
+        "source_utterance": "LA_E_2368562",
+        "p_spoof": 0.3624923825263977,
+        "disagreement": 2.9802322387695312e-08,
+        "ood_distance": 1.522124170759924,
+        "uncertainty_score": 1.2417635275596695e-07,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.362 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1760881",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5940685868263245,
+    "max_p_spoof": 0.5940685868263245,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.478088230565105,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.594 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1760881_seg00",
+        "source_utterance": "LA_E_1760881",
+        "p_spoof": 0.5940685868263245,
+        "disagreement": 0.0,
+        "ood_distance": 1.478088230565105,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.594 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_6488985",
+    "n_segments": 1,
+    "mean_p_spoof": 0.5013482570648193,
+    "max_p_spoof": 0.5013482570648193,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 0.6892903042610408,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.501 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_6488985_seg00",
+        "source_utterance": "LA_E_6488985",
+        "p_spoof": 0.5013482570648193,
+        "disagreement": 0.0,
+        "ood_distance": 0.6892903042610408,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.501 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_1921321",
+    "n_segments": 1,
+    "mean_p_spoof": 0.4634837806224823,
+    "max_p_spoof": 0.4634837806224823,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.3512786941769692,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.463 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_1921321_seg00",
+        "source_utterance": "LA_E_1921321",
+        "p_spoof": 0.4634837806224823,
+        "disagreement": 0.0,
+        "ood_distance": 1.3512786941769692,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.463 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_2222897",
+    "n_segments": 1,
+    "mean_p_spoof": 0.6088709831237793,
+    "max_p_spoof": 0.6088709831237793,
+    "segment_disagreement": 0.0,
+    "mean_uncertainty_score": 0.0,
+    "max_ood_distance": 1.5016985377024845,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "Borderline acoustic score (0.609 in [0.35, 0.65)); deferred for review.",
+    "segments": [
+      {
+        "segment_id": "LA_E_2222897_seg00",
+        "source_utterance": "LA_E_2222897",
+        "p_spoof": 0.6088709831237793,
+        "disagreement": 0.0,
+        "ood_distance": 1.5016985377024845,
+        "uncertainty_score": 0.0,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "Borderline acoustic score (0.609 in [0.35, 0.65)); deferred for review."
+      }
+    ]
+  },
+  {
+    "source_utterance": "LA_E_7322638",
+    "n_segments": 2,
+    "mean_p_spoof": 0.43726590275764465,
+    "max_p_spoof": 0.603948175907135,
+    "segment_disagreement": 0.16668227314949036,
+    "mean_uncertainty_score": 0.22247570853107912,
+    "max_ood_distance": 3.406795082354283,
+    "provenance_status": "Unverified",
+    "trust_level": "Uncertain / Unknown",
+    "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.437; provenance=Unverified).",
+    "segments": [
+      {
+        "segment_id": "LA_E_7322638_seg00",
+        "source_utterance": "LA_E_7322638",
+        "p_spoof": 0.603948175907135,
+        "disagreement": 5.960464477539063e-08,
+        "ood_distance": 3.406795082354283,
+        "uncertainty_score": 0.26746853607890964,
+        "is_uncertain": true,
+        "provenance_status": "Unverified",
+        "trust_level": "Uncertain / Unknown",
+        "rationale": "High predictive disagreement or OOD signal detected (p_spoof=0.604; provenance=Unverified)."
+      },
+      {
+        "segment_id": "LA_E_7322638_seg01",
+        "source_utterance": "LA_E_7322638",
+        "p_spoof": 0.2705836296081543,
+        "disagreement": 0.0,
+        "ood_distance": 2.814368747355848,
+        "uncertainty_score": 0.1774828809832486,
+        "is_uncertain": false,
+        "provenance_status": "Unverified",
+        "trust_level": "Untrusted",
+        "rationale": "Acoustic appears bona fide (p_spoof=0.271), but provenance is Unverified."
+      }
+    ]
+  }
+]

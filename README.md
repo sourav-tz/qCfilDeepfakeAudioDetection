@@ -11,18 +11,27 @@
 
 ---
 
-## 1. Project Overview & Scientific Discipline
+## 1. Project Overview & Proposed Architecture
 
-**Objective:** Design, implement, and rigorously evaluate a reproducible hybrid classical–quantum system (Python, PyTorch, PennyLane) using Parameterized / Variational Quantum Circuits (PQCs/VQCs) to distinguish bona fide human speech from synthetic or manipulated speech, with a primary focus on **unseen-generator** and **cross-dataset** generalisation.
+**Proposed Framework:** **PCV-QCFIL** (*Provenance-Conditioned Cross-View Quantum Intelligence-based Deepfake Acoustic Classifier*), extending the Q-CFIL assignment with Dr. Deepika Saxena's 6-step research workflow:
+
+1. **Multi-View Feature Extraction:** Spectral (+ phase stability), Temporal, Prosodic, and Semantic views ([`multiview.py`](src/qcfil/features/multiview.py)) with train-only view-preserving PCA & `[0, π]` angle scaling ([`transforms.py`](src/qcfil/features/transforms.py)).
+2. **Provenance-Conditioned Quantum Encoding:** Cryptographic/metadata verifier (`device_id`, HMAC signature, timestamp consistency, SHA-256 payload check) + bounded quantum phase modulation (`neutral` mode supported for audio-only benchmarks) ([`verifier.py`](src/qcfil/provenance/verifier.py)).
+3. **Cross-View Quantum Learning:** Shallow 4-qubit (1 qubit/view) and 8-qubit (2 qubits/view) PQCs with structured `cross_view_ring` entanglement vs. non-entangling and parameter-matched classical baselines ([`quantum_circuits.py`](src/qcfil/models/quantum_circuits.py), [`hybrid.py`](src/qcfil/models/hybrid.py)).
+4. **Uncertainty Estimation:** MC/finite-shot disagreement + training-fit Mahalanobis OOD detection ([`uncertainty.py`](src/qcfil/evaluation/uncertainty.py)).
+5. **Four-Level Trust Decision:** `Trusted`, `Untrusted`, `Confirmed DeepFake`, `Uncertain / Unknown` ([`trust_decision.py`](src/qcfil/evaluation/trust_decision.py)).
+6. **Outcome:** Segment-level and Recording-level Trust Reports (JSON & CSV).
+
+> Full technical specification: [docs/architecture.md](docs/architecture.md) · Step-by-step runbook: [docs/implementation_guide.md](docs/implementation_guide.md)
 
 **Core Scientific Rules:**
 1. **No Quantum Supremacy Assumption:** Never assume quantum circuits outperform classical baselines. Evaluate fairly under identical data splits, comparable tuning effort, and transparent computational/parameter budgets. Negative/null results with sound analysis are valid scientific outcomes.
 2. **Strict Execution Order:**
    - Complete the **literature review** (including the mandatory checkpoint on *Scientific Reports*, 12 Nov 2026) and the **Section 15 9-topic study plan** before finalizing any production quantum circuit.
-   - Build leakage-free **audio preprocessing** (16 kHz, fixed segment duration, no destructive denoising/silence removal, utterance-grouped manifests) and **multi-view feature extraction** (Spectral, Phase-related, Temporal/prosodic).
+   - Build leakage-free **audio preprocessing** (16 kHz, fixed segment duration, no destructive denoising/silence removal, utterance-grouped manifests) and **multi-view feature extraction**.
    - Establish **strong classical baselines** first.
    - Start with a **4-qubit prototype**, verify parameter-shift gradients and training on a balanced subset, and only then scale to an **8-qubit model**.
-3. **No Data Leakage:** Fit scalers, PCA, and projection layers strictly on training partitions. Never split segments from the same source utterance across train/val/test. Never tune hyperparameters on ASVspoof 2021 DF evaluation labels.
+3. **No Data Leakage:** Fit scalers, PCA, OOD detectors, and projection layers strictly on training partitions. Never split segments from the same source utterance across train/val/test. Never tune hyperparameters on ASVspoof 2021 DF evaluation labels.
 
 ---
 

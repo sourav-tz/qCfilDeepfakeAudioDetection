@@ -1,4 +1,4 @@
-"""Multi-view feature extraction: Spectral, Phase-related, Temporal/prosodic (Section 5.3)."""
+"""Multi-view feature extraction: Spectral, Temporal, Prosodic, and Semantic views (Step 1 & Section 5.3)."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from scipy.fft import dct
 class MultiViewResult:
     vector: np.ndarray
     names: list[str]
-    groups: list[str]  # "spectral" | "phase" | "temporal"
+    groups: list[str]  # "spectral" | "temporal" | "prosodic" | "semantic" (or "phase")
 
     def group_indices(self, group_name: str) -> list[int]:
         return [i for i, g in enumerate(self.groups) if g == group_name]
@@ -59,7 +59,6 @@ def _compute_lfcc(
     power = np.abs(stft) ** 2
     freqs = librosa.fft_frequencies(sr=sr, n_fft=n_fft)
 
-    # Linear triangular filterbank across [0, sr/2]
     edges = np.linspace(0.0, sr / 2.0, n_filters + 2)
     fb = np.zeros((n_filters, len(freqs)), dtype=np.float32)
     for m in range(1, n_filters + 1):
@@ -70,12 +69,15 @@ def _compute_lfcc(
 
     filter_energies = np.maximum(fb @ power, 1e-10)
     log_energies = np.log(filter_energies)
-    lfcc = dct(log_energies, type=2, axis=0, norm="ortho")[:n_lfcc]
-    return lfcc
+    return dct(log_energies, type=2, axis=0, norm="ortho")[:n_lfcc]
 
 
 class MultiViewExtractor:
-    """Extract compact, reproducible Spectral, Phase-related, and Temporal descriptors."""
+    """Extract compact, reproducible multi-view acoustic descriptors.
+
+    Supports both the 4-view workflow (spectral, temporal, prosodic, semantic)
+    and legacy 3-view ablations (spectral, phase, temporal).
+    """
 
     def __init__(
         self,
@@ -85,7 +87,8 @@ class MultiViewExtractor:
         win_length: int = 400,
         n_mels: int = 40,
         n_lfcc: int = 20,
-        views: tuple[str, ...] = ("spectral", "phase", "temporal"),
+        views: tuple[str, ...] = ("spectral", "temporal", "prosodic", "semantic"),
+        include_phase_in_spectral: bool = True,
     ) -> None:
         self.sr = sample_rate
         self.n_fft = n_fft
@@ -94,8 +97,10 @@ class MultiViewExtractor:
         self.n_mels = n_mels
         self.n_lfcc = n_lfcc
         self.views = tuple(views)
+        self.include_phase_in_spectral = include_phase_in_spectral
 
     def extract_spectral(self, signal: np.ndarray) -> tuple[list[float], list[str], list[str]]:
+        """Log-Mel bands, LFCC, spectral shape descriptors, and optional phase-stability cues."""
         vals: list[float] = []
         names: list[str] = []
         groups: list[str] = []
@@ -109,7 +114,6 @@ class MultiViewExtractor:
             n_mels=self.n_mels,
         )
         log_mel = librosa.power_to_db(mel, ref=np.max)
-        # Compact band summaries across low/mid/high mel bands + full LFCC
         band_means = np.array([
             np.mean(log_mel[:13], axis=0),
             np.mean(log_mel[13:26], axis=0),
@@ -139,6 +143,13 @@ class MultiViewExtractor:
             vals.extend(v)
             names.extend(n)
             groups.extend(g)
+
+        if self.include_phase_in_spectral and "phase" not in self.views:
+            pv, pn, _ = self.extract_phase(signal)
+            vals.extend(pv)
+            names.extend(pn)
+            groups.extend(["spectral"] * len(pv))
+
         return vals, names, groups
 
     def extract_phase(self, signal: np.ndarray) -> tuple[list[float], list[str], list[str]]:
@@ -151,12 +162,9 @@ class MultiViewExtractor:
         mag = np.abs(stft)
         phase = np.angle(stft)
 
-        # Instantaneous frequency proxy: wrapped phase difference along time frames
         dphase_dt = np.angle(np.exp(1j * np.diff(phase, axis=1, prepend=phase[:, :1])))
-        # Group delay proxy: negative phase difference along frequency bins
         dphase_df = -np.angle(np.exp(1j * np.diff(phase, axis=0, prepend=phase[:1, :])))
 
-        # Weight by magnitude to suppress noisy near-zero bins
         weights = mag / (np.sum(mag, axis=0, keepdims=True) + 1e-8)
         inst_freq_mean = np.sum(weights * dphase_dt, axis=0, keepdims=True)
         group_delay_mean = np.sum(weights * dphase_df, axis=0, keepdims=True)
@@ -174,44 +182,147 @@ class MultiViewExtractor:
         return vals, names, groups
 
     def extract_temporal(self, signal: np.ndarray) -> tuple[list[float], list[str], list[str]]:
-        """Extract F0/pitch, voiced ratio, RMS energy dynamics, and ZCR."""
+        """Extract short-time energy, energy dynamics, zero-crossing rate, and envelope flux."""
         vals: list[float] = []
         names: list[str] = []
         groups: list[str] = []
 
         rms = librosa.feature.rms(y=signal, frame_length=self.win_length, hop_length=self.hop_length)
         rms_delta = np.diff(rms, axis=1, prepend=rms[:, :1])
+        rms_accel = np.diff(rms_delta, axis=1, prepend=rms_delta[:, :1])
         zcr = librosa.feature.zero_crossing_rate(y=signal, frame_length=self.win_length, hop_length=self.hop_length)
-
-        f0, voiced_flag, _ = librosa.pyin(
-            signal,
-            fmin=50.0,
-            fmax=500.0,
-            sr=self.sr,
-            frame_length=max(self.win_length, 1024),
-            hop_length=self.hop_length,
-        )
-        voiced_ratio = float(np.mean(voiced_flag)) if len(voiced_flag) > 0 else 0.0
-        voiced_f0 = f0[voiced_flag & np.isfinite(f0)] if len(f0) > 0 else np.array([], dtype=np.float32)
+        onset_env = librosa.onset.onset_strength(y=signal, sr=self.sr, hop_length=self.hop_length)[None, :]
 
         for feat, prefix in (
             (rms, "temp_rms"),
             (rms_delta, "temp_rms_delta"),
+            (rms_accel, "temp_rms_accel"),
             (zcr, "temp_zcr"),
+            (onset_env, "temp_onset_env"),
         ):
             v, n, g = _summarize_frames(feat, prefix, "temporal")
             vals.extend(v)
             names.extend(n)
             groups.extend(g)
 
-        f0_stats = (
-            (float(np.mean(voiced_f0)), float(np.std(voiced_f0)), float(np.median(voiced_f0)))
-            if len(voiced_f0) > 0
-            else (0.0, 0.0, 0.0)
+        vals.append(float(len(signal) / self.sr))
+        names.append("temp_duration_sec")
+        groups.append("temporal")
+        return vals, names, groups
+
+    def extract_prosodic(self, signal: np.ndarray) -> tuple[list[float], list[str], list[str]]:
+        """Extract F0/pitch contour statistics, voiced/unvoiced ratio, and pitch dynamics."""
+        vals: list[float] = []
+        names: list[str] = []
+        groups: list[str] = []
+
+        frame_len = max(self.win_length, 1024)
+        f0 = librosa.yin(
+            signal,
+            fmin=50.0,
+            fmax=500.0,
+            sr=self.sr,
+            frame_length=frame_len,
+            hop_length=self.hop_length,
         )
-        vals.extend([voiced_ratio, *f0_stats, float(len(signal) / self.sr)])
-        names.extend(["temp_voiced_ratio", "temp_f0_mean", "temp_f0_std", "temp_f0_median", "temp_duration_sec"])
-        groups.extend(["temporal"] * 5)
+        rms = librosa.feature.rms(y=signal, frame_length=self.win_length, hop_length=self.hop_length)[0]
+        n_frames = min(len(f0), len(rms))
+        f0 = f0[:n_frames]
+        rms = rms[:n_frames]
+
+        energy_thresh = max(1e-4, 0.25 * float(np.median(rms))) if n_frames > 0 else 1e-4
+        voiced_flag = (rms > energy_thresh) & np.isfinite(f0) & (f0 > 55.0) & (f0 < 495.0)
+        voiced_ratio = float(np.mean(voiced_flag)) if n_frames > 0 else 0.0
+        voiced_f0 = f0[voiced_flag] if n_frames > 0 else np.array([], dtype=np.float32)
+
+        if len(voiced_f0) > 1:
+            f0_delta = np.diff(voiced_f0)
+            f0_stats = (
+                float(np.mean(voiced_f0)),
+                float(np.std(voiced_f0)),
+                float(np.median(voiced_f0)),
+                float(np.percentile(voiced_f0, 90) - np.percentile(voiced_f0, 10)),
+                float(np.mean(np.abs(f0_delta))),
+            )
+        elif len(voiced_f0) == 1:
+            val = float(voiced_f0[0])
+            f0_stats = (val, 0.0, val, 0.0, 0.0)
+        else:
+            f0_stats = (0.0, 0.0, 0.0, 0.0, 0.0)
+
+        transitions = int(np.sum(np.abs(np.diff(voiced_flag.astype(int))))) if n_frames > 1 else 0
+        duration_sec = max(len(signal) / self.sr, 1e-6)
+        rms_voiced_ratio = float(np.mean(rms[voiced_flag]) / (np.mean(rms) + 1e-8)) if np.any(voiced_flag) else 0.0
+
+        vals.extend([voiced_ratio, *f0_stats, transitions / duration_sec, rms_voiced_ratio])
+        names.extend([
+            "pros_voiced_ratio",
+            "pros_f0_mean",
+            "pros_f0_std",
+            "pros_f0_median",
+            "pros_f0_iqr",
+            "pros_f0_abs_delta_mean",
+            "pros_voiced_transitions_per_sec",
+            "pros_voiced_energy_ratio",
+        ])
+        groups.extend(["prosodic"] * len(vals))
+        return vals, names, groups
+
+    def extract_semantic(self, signal: np.ndarray) -> tuple[list[float], list[str], list[str]]:
+        """Extract articulatory-phonetic & syllabic-modulation descriptors for the Semantic view.
+
+        Uses MFCC formant/articulation trajectories, spectral contrast/flatness, and
+        2-8 Hz syllabic envelope modulation energy ratio (offline & deterministic).
+        """
+        vals: list[float] = []
+        names: list[str] = []
+        groups: list[str] = []
+
+        mfcc = librosa.feature.mfcc(
+            y=signal,
+            sr=self.sr,
+            n_mfcc=13,
+            n_fft=self.n_fft,
+            hop_length=self.hop_length,
+            win_length=self.win_length,
+        )
+        mfcc_delta = librosa.feature.delta(mfcc) if mfcc.shape[1] >= 9 else np.zeros_like(mfcc)
+        contrast = librosa.feature.spectral_contrast(
+            y=signal, sr=self.sr, n_fft=self.n_fft, hop_length=self.hop_length, win_length=self.win_length
+        )
+        flatness = librosa.feature.spectral_flatness(
+            y=signal, n_fft=self.n_fft, hop_length=self.hop_length, win_length=self.win_length
+        )
+
+        for feat, prefix in (
+            (mfcc[:8], "sem_mfcc"),
+            (mfcc_delta[:8], "sem_mfcc_delta"),
+            (contrast, "sem_contrast"),
+            (flatness, "sem_flatness"),
+        ):
+            v, n, g = _summarize_frames(feat, prefix, "semantic")
+            vals.extend(v)
+            names.extend(n)
+            groups.extend(g)
+
+        # Syllabic modulation rate (2-8 Hz) over frame-rate RMS envelope (~100 Hz frame rate)
+        rms = librosa.feature.rms(y=signal, frame_length=self.win_length, hop_length=self.hop_length)[0]
+        frame_rate = self.sr / float(self.hop_length)
+        if len(rms) >= 8:
+            centered = rms - np.mean(rms)
+            mod_spec = np.abs(np.fft.rfft(centered)) ** 2
+            mod_freqs = np.fft.rfftfreq(len(centered), d=1.0 / frame_rate)
+            total_mod = float(np.sum(mod_spec)) + 1e-10
+            syllabic_mask = (mod_freqs >= 2.0) & (mod_freqs <= 8.0)
+            syllabic_ratio = float(np.sum(mod_spec[syllabic_mask]) / total_mod)
+            p_mod = mod_spec / total_mod
+            mod_entropy = float(-np.sum(p_mod * np.log(p_mod + 1e-12)))
+        else:
+            syllabic_ratio, mod_entropy = 0.0, 0.0
+
+        vals.extend([syllabic_ratio, mod_entropy])
+        names.extend(["sem_syllabic_mod_ratio", "sem_mod_entropy"])
+        groups.extend(["semantic", "semantic"])
         return vals, names, groups
 
     def extract(self, signal: np.ndarray) -> MultiViewResult:
@@ -224,6 +335,8 @@ class MultiViewExtractor:
             "spectral": self.extract_spectral,
             "phase": self.extract_phase,
             "temporal": self.extract_temporal,
+            "prosodic": self.extract_prosodic,
+            "semantic": self.extract_semantic,
         }
         for view in self.views:
             if view not in extractors:
